@@ -1,0 +1,200 @@
+[
+  {
+    "source": "manual-soporte",
+    "title": "Problemas de firma",
+    "text": "Si el usuario no puede firmar, debe verificar su conexión a internet. Luego debe cerrar sesión y volver a ingresar. Si el problema continúa, revisar que el navegador permita ventanas emergentes. Si aún falla, se debe escalar a soporte.",
+    "metadata": {
+      "modulo": "firma",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "No puedo reservar un turno",
+    "text": "Si el usuario no puede reservar un turno, debe verificar que haya seleccionado correctamente la fecha y la hora. También debe confirmar que no tenga otro turno activo en el mismo horario. Si el problema continúa, cerrar sesión y volver a ingresar. Si persiste, se debe escalar a soporte.",
+    "metadata": {
+      "modulo": "turnos",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "El turno no aparece en el historial",
+    "text": "Si un turno no aparece en el historial, el usuario debe actualizar la página o cerrar sesión y volver a ingresar. Verificar que el turno haya sido confirmado correctamente. Si el turno sigue sin aparecer, se debe escalar a soporte para validación manual.",
+    "metadata": {
+      "modulo": "historial",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "No puedo iniciar sesión",
+    "text": "Si el usuario no puede iniciar sesión, debe verificar que el correo y la contraseña sean correctos. En caso de haber olvidado la contraseña, debe usar la opción de recuperación. Si el problema persiste, comprobar la conexión a internet y luego escalar a soporte.",
+    "metadata": {
+      "modulo": "autenticacion",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "No puedo cancelar un turno",
+    "text": "Para cancelar un turno, el usuario debe ingresar a la sección de turnos activos y seleccionar la opción cancelar. Si el sistema no permite la cancelación, verificar si el turno ya se encuentra dentro del tiempo límite permitido. Si aún así no se puede cancelar, se debe escalar a soporte.",
+    "metadata": {
+      "modulo": "turnos",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "No recibo notificaciones",
+    "text": "Si el usuario no recibe notificaciones, debe revisar que su correo electrónico esté correctamente registrado y que las notificaciones estén habilitadas en su perfil. También debe revisar la carpeta de spam. Si el problema continúa, se debe escalar a soporte.",
+    "metadata": {
+      "modulo": "notificaciones",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "¿Para qué sirve el sistema?",
+    "text": "El sistema sirve para gestionar empleados y controlar los tiempos de su jornada laboral. Permite registrar horarios de trabajo, descansos, almuerzos y otros tiempos fuera de la jornada como reuniones, permisos o capacitaciones. También permite generar reportes y exportarlos a Excel.",
+    "metadata": {
+      "modulo": "general",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "¿Quiénes pueden ingresar al sistema?",
+    "text": "Solo pueden ingresar al sistema los empleados autorizados por la empresa. El acceso está limitado a ciertas áreas administrativas definidas por la organización. Si un usuario no puede ingresar, debe verificar que pertenece a un área autorizada.",
+    "metadata": {
+      "modulo": "acceso",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "No puedo iniciar sesión",
+    "text": "Si no puedes iniciar sesión, revisa que tu número de identificación y contraseña estén correctos. Si el problema continúa, es posible que no tengas permisos de acceso o que tus datos no estén actualizados. En ese caso, debes contactar al administrador del sistema.",
+    "metadata": {
+      "modulo": "acceso",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "¿Qué información tiene un empleado en el sistema?",
+    "text": "Cada empleado tiene registrada su información personal básica y está asociado a un área de trabajo, un turno y sus horarios de descanso y almuerzo. Esta información permite que el sistema controle correctamente sus tiempos laborales.",
+    "metadata": {
+      "modulo": "empleados",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "¿Qué es un turno?",
+    "text": "Un turno define el horario de trabajo de un empleado. Indica la hora de inicio, la hora de fin y el tipo de jornada. Los turnos permiten organizar correctamente los horarios laborales.",
+    "metadata": {
+      "modulo": "turnos",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "¿Qué diferencia hay entre break y almuerzo?",
+    "text": "El break es un descanso corto durante la jornada laboral, mientras que el almuerzo es un descanso más largo destinado a la comida. Ambos forman parte de la jornada y tienen horarios y duraciones diferentes.",
+    "metadata": {
+      "modulo": "recesos",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "¿Qué es una jornada laboral?",
+    "text": "La jornada laboral es el tiempo total que un empleado trabaja en un día. Incluye el inicio y fin del trabajo, así como los descansos y el almuerzo.",
+    "metadata": {
+      "modulo": "jornada",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "¿Qué son los tiempos fuera de trabajo?",
+    "text": "Los tiempos fuera de trabajo son periodos en los que el empleado no está realizando su actividad habitual, como reuniones, capacitaciones, permisos o visitas. Estos tiempos se registran para llevar un control adecuado.",
+    "metadata": {
+      "modulo": "pausas",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "¿Puedo registrar pausas para varios empleados a la vez?",
+    "text": "Sí. El sistema permite registrar un mismo tipo de pausa o actividad para varios empleados al mismo tiempo, lo que facilita el control cuando ocurre un evento grupal.",
+    "metadata": {
+      "modulo": "pausas",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "¿Qué es una observación en una pausa?",
+    "text": "La observación es un comentario adicional que permite explicar el motivo de una pausa o tiempo fuera de trabajo. Es útil para dejar constancia de situaciones especiales.",
+    "metadata": {
+      "modulo": "pausas",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "¿Qué muestra el reporte de jornada total?",
+    "text": "El reporte de jornada total muestra los horarios trabajados por uno o varios empleados en un rango de fechas. Incluye información sobre inicio de jornada, descansos, almuerzo y fin del día.",
+    "metadata": {
+      "modulo": "reportes",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "¿Qué muestra el reporte de pausas y visitas?",
+    "text": "Este reporte muestra todas las pausas registradas, como reuniones, visitas o permisos, en un rango de fechas. Permite filtrar por empleado o ver la información de todos.",
+    "metadata": {
+      "modulo": "reportes",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "¿Puedo exportar los reportes?",
+    "text": "Sí. Los reportes pueden exportarse a un archivo Excel para su análisis o respaldo. El archivo contiene exactamente la información que se visualiza en pantalla.",
+    "metadata": {
+      "modulo": "exportacion",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "¿Qué significa CI?",
+    "text": "CI se refiere al número de identificación del empleado y se utiliza para identificarlo dentro del sistema.",
+    "metadata": {
+      "modulo": "glosario",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "¿Qué es una pausa?",
+    "text": "Una pausa es un tiempo registrado en el que el empleado se encuentra fuera de su actividad laboral normal, como una reunión, visita o capacitación.",
+    "metadata": {
+      "modulo": "glosario",
+      "rol": "usuario"
+    }
+  },
+  {
+    "source": "manual-soporte",
+    "title": "¿Qué es una pausa?",
+    "text": "Una pausa es un tiempo registrado en el que el empleado se encuentra fuera de su actividad laboral normal, como una reunión, visita o capacitación.",
+    "metadata": {
+      "modulo": "glosario",
+      "rol": "usuario"
+    }
+  }
+]

@@ -1,0 +1,806 @@
+{
+  "version": 2,
+  "items": [
+    {
+      "id": "kb_0001",
+      "source": "manual-soporte",
+      "title": "¿Para qué sirve el sistema?",
+      "chunk": "El sistema sirve para gestionar empleados y controlar los tiempos de su jornada laboral. Permite registrar horarios de trabajo, descansos, almuerzos y otros tiempos fuera de la jornada como reuniones, permisos o capacitaciones. También permite generar reportes y exportarlos a Excel.",
+      "metadata": {
+        "modulo": "general",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0002",
+      "source": "manual-soporte",
+      "title": "¿Quiénes pueden ingresar al sistema?",
+      "chunk": "Solo pueden ingresar al sistema los empleados autorizados por la empresa. El acceso está limitado a ciertas áreas administrativas definidas por la organización.",
+      "metadata": {
+        "modulo": "acceso",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0003",
+      "source": "manual-soporte",
+      "title": "No puedo iniciar sesión",
+      "chunk": "Verifica que tu CI y contraseña estén correctos. Si olvidaste la contraseña, usa recuperación. Si continúa, revisa conexión a internet y solicita validación de permisos.",
+      "metadata": {
+        "modulo": "autenticacion",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0004",
+      "source": "manual-soporte",
+      "title": "¿Qué información tiene un empleado?",
+      "chunk": "Cada empleado tiene datos personales básicos y está asociado a un área, un turno y sus horarios de descanso y almuerzo. Esto permite controlar su jornada.",
+      "metadata": {
+        "modulo": "empleados",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0005",
+      "source": "manual-soporte",
+      "title": "¿Qué es un turno?",
+      "chunk": "Un turno define el horario de trabajo de un empleado. Indica hora de inicio, hora de fin y el tipo de jornada. Los turnos organizan los horarios laborales.",
+      "metadata": {
+        "modulo": "turnos",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0006",
+      "source": "manual-soporte",
+      "title": "¿Qué diferencia hay entre break y almuerzo?",
+      "chunk": "El break es un descanso corto durante la jornada. El almuerzo es un descanso más largo destinado a la comida. Ambos tienen horarios y duraciones diferentes.",
+      "metadata": {
+        "modulo": "recesos",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0007",
+      "source": "manual-soporte",
+      "title": "¿Qué es una jornada laboral?",
+      "chunk": "La jornada laboral es el tiempo total que un empleado trabaja en un día. Incluye inicio y fin de trabajo, descansos y almuerzo.",
+      "metadata": {
+        "modulo": "jornada",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0008",
+      "source": "manual-soporte",
+      "title": "¿Qué son los tiempos fuera de trabajo?",
+      "chunk": "Son periodos en los que el empleado no realiza su actividad habitual, como reuniones, capacitaciones, permisos o visitas. Se registran para control.",
+      "metadata": {
+        "modulo": "pausas",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0009",
+      "source": "manual-soporte",
+      "title": "¿Puedo registrar pausas para varios empleados?",
+      "chunk": "Sí. El sistema permite registrar un mismo tipo de pausa para varios empleados al mismo tiempo.",
+      "metadata": {
+        "modulo": "pausas",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0010",
+      "source": "manual-soporte",
+      "title": "¿Qué es una observación en una pausa?",
+      "chunk": "Es un comentario adicional que explica el motivo de la pausa o tiempo fuera. Sirve para dejar constancia de situaciones especiales.",
+      "metadata": {
+        "modulo": "pausas",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0011",
+      "source": "manual-soporte",
+      "title": "¿Qué muestra el reporte de jornada?",
+      "chunk": "Muestra horarios trabajados por empleados en un rango de fechas. Incluye ingreso, salida, break y almuerzo.",
+      "metadata": {
+        "modulo": "reportes",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0012",
+      "source": "manual-soporte",
+      "title": "¿Qué muestra el reporte de pausas y visitas?",
+      "chunk": "Muestra pausas registradas (reuniones, visitas o permisos) en un rango de fechas, con filtros por empleado.",
+      "metadata": {
+        "modulo": "reportes",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0013",
+      "source": "manual-soporte",
+      "title": "¿Puedo exportar los reportes?",
+      "chunk": "Sí. Los reportes pueden exportarse a un archivo Excel para análisis o respaldo.",
+      "metadata": {
+        "modulo": "exportacion",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0014",
+      "source": "manual-soporte",
+      "title": "¿Qué significa CI?",
+      "chunk": "CI es el número de identificación del empleado y se usa para identificarlo en el sistema.",
+      "metadata": {
+        "modulo": "glosario",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0015",
+      "source": "manual-soporte",
+      "title": "Problemas de firma",
+      "chunk": "Si el usuario no puede firmar, debe verificar conexión a internet, cerrar sesión y volver a ingresar. Revisar ventanas emergentes. Si continúa, escalar a soporte.",
+      "metadata": {
+        "modulo": "firma",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0016",
+      "source": "manual-soporte",
+      "title": "No recibo notificaciones",
+      "chunk": "Revisa que el correo esté registrado y que las notificaciones estén habilitadas. Verifica carpeta de spam. Si continúa, escalar a soporte.",
+      "metadata": {
+        "modulo": "notificaciones",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0017",
+      "source": "manual-soporte",
+      "title": "No puedo reservar un turno",
+      "chunk": "Verifica que seleccionaste fecha y hora correctamente y que no tengas otro turno activo en el mismo horario. Cierra sesión y vuelve a ingresar si persiste.",
+      "metadata": {
+        "modulo": "turnos",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0018",
+      "source": "manual-soporte",
+      "title": "El turno no aparece en el historial",
+      "chunk": "Actualiza la página o cierra sesión y vuelve a ingresar. Verifica que el turno haya sido confirmado. Si no aparece, escalar a soporte.",
+      "metadata": {
+        "modulo": "turnos",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0019",
+      "source": "manual-soporte",
+      "title": "No puedo cancelar un turno",
+      "chunk": "Ingresa a turnos activos y selecciona cancelar. Si el sistema no permite la cancelación, verifica el tiempo límite. Si persiste, escalar a soporte.",
+      "metadata": {
+        "modulo": "turnos",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0020",
+      "source": "manual-soporte",
+      "title": "Como registrar una pausa individual",
+      "chunk": "Para registrar una pausa individual (visita), se requiere CI/firma, tipo de pausa y opcionalmente sub_tipo u observacion. El sistema registra inicio y fin en el mismo endpoint.",
+      "metadata": {
+        "modulo": "pausas",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0021",
+      "source": "manual-soporte",
+      "title": "Como registrar pausas activas grupales",
+      "chunk": "Para registrar pausas activas grupales, se necesita lista de CI, tipo, fecha y hora de inicio. Sub_tipo, observacion y hora_fin son opcionales.",
+      "metadata": {
+        "modulo": "pausas",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0022",
+      "source": "manual-soporte",
+      "title": "Como consultar una firma por CI",
+      "chunk": "Para consultar firma, se usa el CI del empleado y opcionalmente una fecha (YYYY-MM-DD). Si no hay firma, el sistema devuelve no encontrado.",
+      "metadata": {
+        "modulo": "firma",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0023",
+      "source": "manual-soporte",
+      "title": "Como registrar firma del dia",
+      "chunk": "El registro de firma usa el CI del empleado y crea el evento correspondiente (ingreso, break, almuerzo o salida) segun el estado actual.",
+      "metadata": {
+        "modulo": "firma",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0024",
+      "source": "manual-soporte",
+      "title": "Como generar reporte de jornada",
+      "chunk": "El reporte de jornada requiere fechaInicio y fechaFin (YYYY-MM-DD), y puede filtrar por CI. Devuelve ingreso, salida, break, almuerzo y observaciones.",
+      "metadata": {
+        "modulo": "reportes",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0025",
+      "source": "manual-soporte",
+      "title": "Como generar reporte de pausas",
+      "chunk": "El reporte de pausas requiere fechaInicio y fechaFin (YYYY-MM-DD), y puede filtrar por CI. Devuelve tipo, sub_tipo, fecha y horas.",
+      "metadata": {
+        "modulo": "reportes",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0026",
+      "source": "manual-soporte",
+      "title": "¿Cómo registro mi entrada de trabajo?",
+      "chunk": "📍 REGISTRAR ENTRADA\n\n━━━━━━━━━━━━━━\n\n📌 PASOS:\n\n1️⃣ Abre FIRMA\n\n2️⃣ Click en ENTRADA\n\n3️⃣ Sistema registra hora\n\n4️⃣ Recibirás confirmación\n\n5️⃣ Si llegas tarde:\n   Atraso automático\n   Notificación en rojo\n\n━━━━━━━━━━━━━━\n\n⚠️ IMPORTANTE:\n• Registra al llegar\n• Después registra salida\n• Ambas son obligatorias\n\n💡 Duda: Contacta soporte",
+      "keywords": ["entrada", "firma", "registro"],
+      "metadata": {"modulo": "firma", "rol": "usuario"},
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0027",
+      "source": "manual-soporte",
+      "title": "¿Cómo registro mi break o descanso?",
+      "chunk": "Para registrar un break, presiona el botón de inicio de break. Cuando regreses, presiona el botón de regreso de break para registrar tu vuelta.",
+      "metadata": {
+        "modulo": "firma",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0028",
+      "source": "manual-soporte",
+      "title": "¿Cómo registro mi almuerzo?",
+      "chunk": "Para registrar almuerzo, presiona el botón de inicio de almuerzo. Cuando regreses del almuerzo, presiona el botón de regreso para registrar el fin del almuerzo.",
+      "metadata": {
+        "modulo": "firma",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0029",
+      "source": "manual-soporte",
+      "title": "¿Cómo registro mi salida de trabajo?",
+      "chunk": "Para registrar tu salida al final del día, presiona el botón de firma de salida. Este marca el fin de tu jornada laboral.",
+      "metadata": {
+        "modulo": "firma",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0030",
+      "source": "manual-soporte",
+      "title": "¿Qué es una pausa o tiempo fuera?",
+      "chunk": "Una pausa es un período donde abandonas tu puesto de trabajo por motivos como reuniones, visitas, permisos, capacitaciones u otras actividades no laborales.",
+      "metadata": {
+        "modulo": "pausas",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0031",
+      "source": "manual-soporte",
+      "title": "¿Cómo registro una pausa individual?",
+      "chunk": "Para una pausa individual (visita), presiona el botón de registro de pausa, selecciona el tipo (reunión, visita, etc.) e ingresa tus datos. Para terminar, presiona nuevamente.",
+      "metadata": {
+        "modulo": "pausas",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0032",
+      "source": "manual-soporte",
+      "title": "¿Cuáles son los tipos de pausas disponibles?",
+      "chunk": "Los tipos de pausas incluyen: reunión, visita, permiso, capacitación, y otras actividades. Cada tipo puede tener sub-tipos adicionales según la política de la empresa.",
+      "metadata": {
+        "modulo": "pausas",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0033",
+      "source": "manual-soporte",
+      "title": "¿Puedo agregar observaciones a una pausa?",
+      "chunk": "Sí, al registro de una pausa puedes agregar observaciones o notas adicionales para explicar el motivo o detalles de la pausa.",
+      "metadata": {
+        "modulo": "pausas",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0034",
+      "source": "manual-soporte",
+      "title": "¿Cómo accedo a mis turnos asignados?",
+      "chunk": "Ve a la sección de Turnos en el menú principal. Podrás ver tus turnos asignados, fechas y horarios.",
+      "metadata": {
+        "modulo": "turnos",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0035",
+      "source": "manual-soporte",
+      "title": "¿Cómo filtro turnos por horario?",
+      "chunk": "En la sección de turnos, puedes filtrar por tipo de turno, rango de horas, o fecha específica.",
+      "metadata": {
+        "modulo": "turnos",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0036",
+      "source": "manual-soporte",
+      "title": "¿Qué es un área de trabajo?",
+      "chunk": "Un área es la sección o departamento al que perteneces. Cada empleado está asignado a un área específica.",
+      "metadata": {
+        "modulo": "empleados",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0037",
+      "source": "manual-soporte",
+      "title": "¿Cómo cambio mi contraseña?",
+      "chunk": "En tu perfil de usuario, busca la opción de cambiar contraseña. Se te pedirá la contraseña actual y la nueva contraseña.",
+      "metadata": {
+        "modulo": "perfil",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0038",
+      "source": "manual-soporte",
+      "title": "¿Cómo actualizo mi información de contacto?",
+      "chunk": "Ve a tu perfil y busca la sección de información personal. Puedes actualizar teléfono, correo y otros datos.",
+      "metadata": {
+        "modulo": "perfil",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0039",
+      "source": "manual-soporte",
+      "title": "¿Puedo descargar mis reportes en Excel?",
+      "chunk": "Sí, todos los reportes incluyen un botón para descargar en formato Excel. Esto facilita análisis y distribución.",
+      "metadata": {
+        "modulo": "reportes",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0040",
+      "source": "manual-soporte",
+      "title": "¿Qué información aparece en el reporte de jornada?",
+      "chunk": "El reporte muestra: hora de ingreso, hora de salida, duración del break, hora de almuerzo, atrasos y observaciones.",
+      "metadata": {
+        "modulo": "reportes",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0041",
+      "source": "manual-soporte",
+      "title": "¿Puedo ver el historial de mis pausas?",
+      "chunk": "Sí, ve a Reportes y selecciona Pausas y Visitas. Podrás ver un historial completo con fechas, tipos y duraciones.",
+      "metadata": {
+        "modulo": "reportes",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0042",
+      "source": "manual-soporte",
+      "title": "¿Qué hacer si olvido registrar una pausa?",
+      "chunk": "Contacta al administrador o RRHH. Ellos pueden registrar retros o correcciones en el sistema.",
+      "metadata": {
+        "modulo": "pausas",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0043",
+      "source": "manual-soporte",
+      "title": "¿Qué hacer si olvido registrar entrada o salida?",
+      "chunk": "Comunica al administrador lo sucedido. El sistema permite cargar ausentes o completar firmas incompletas.",
+      "metadata": {
+        "modulo": "firma",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0044",
+      "source": "manual-soporte",
+      "title": "¿Cómo veo mi cronómetro de trabajo?",
+      "chunk": "El cronómetro aparece en la página principal y muestra el tiempo transcurrido desde tu entrada. Se actualiza en tiempo real.",
+      "metadata": {
+        "modulo": "tiempo",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0045",
+      "source": "manual-soporte",
+      "title": "¿Qué significa el estado ABIERTO en una pausa?",
+      "chunk": "Abierto significa que la pausa comenzó pero aun no ha terminado. Debes presionar nuevamente para registrar el regreso.",
+      "metadata": {
+        "modulo": "pausas",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0046",
+      "source": "manual-soporte",
+      "title": "¿Qué significa el estado CERRADO?",
+      "chunk": "Cerrado indica que el evento (entrada, salida, break, pausa) ya fue completado con inicio y fin registrados.",
+      "metadata": {
+        "modulo": "firma",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0047",
+      "source": "manual-soporte",
+      "title": "¿Puedo editar una pausa registrada?",
+      "chunk": "Las pausas registradas generalmente no se pueden editar directamente. Comunica cambios necesarios al administrador.",
+      "metadata": {
+        "modulo": "pausas",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0048",
+      "source": "manual-soporte",
+      "title": "¿Cómo hago un reporte de jornada de un rango de fechas?",
+      "chunk": "Ve a Reportes, selecciona Jornada Total, ingresa fecha inicio y fin, y presiona generar. Puedes filtrar por empleado.",
+      "metadata": {
+        "modulo": "reportes",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0049",
+      "source": "manual-soporte",
+      "title": "¿Cómo hago un reporte de pausas de un rango de fechas?",
+      "chunk": "Ve a Reportes, selecciona Pausas y Visitas, ingresa fecha inicio y fin, y presiona generar. Puedes filtrar por empleado.",
+      "metadata": {
+        "modulo": "reportes",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0050",
+      "source": "manual-soporte",
+      "title": "¿Qué debo hacer en caso de problemas técnicos?",
+      "chunk": "Intenta refrescar la página, limpiar cache del navegador o cerrar sesión y reintentar. Si persiste, contacta a soporte.",
+      "metadata": {
+        "modulo": "soporte",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0051",
+      "source": "manual-soporte",
+      "title": "Que navegadores soporta el sistema",
+      "chunk": "El sistema soporta Chrome, Firefox, Safari y Edge. Se recomienda usar la versión más reciente del navegador.",
+      "metadata": {
+        "modulo": "soporte",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0052",
+      "source": "manual-soporte",
+      "title": "¿Cómo sé si el sistema está funcionando correctamente?",
+      "chunk": "Puedes verificar en la sección de estado o contactar al administrador. Si ves errores, toma nota del mensaje.",
+      "metadata": {
+        "modulo": "soporte",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0053",
+      "source": "manual-soporte",
+      "title": "¿Cómo es el flujo de entrada trabajo",
+      "chunk": "El flujo es: 1) Iniciar sesión 2) Presionar botón firma entrada 3) Sistema registra hora 4) Aparece cronómetro de jornada.",
+      "metadata": {
+        "modulo": "firma",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0054",
+      "source": "manual-soporte",
+      "title": "¿Cómo es el flujo de una pausa individual?",
+      "chunk": "El flujo es: 1) Presionar botón pausa 2) Seleccionar tipo (reunión, visita, etc) 3) Agregar observación 4) Presionar nuevamente para terminar.",
+      "metadata": {
+        "modulo": "pausas",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0055",
+      "source": "manual-soporte",
+      "title": "¿Cuál es la diferencia entre firma y pausa?",
+      "chunk": "Firma registra eventos principales (entrada, salida, break). Pausa registra tiempos fuera adicionales (reuniones, visitas).",
+      "metadata": {
+        "modulo": "conceptos",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0056",
+      "source": "manual-soporte",
+      "title": "¿Puedo registrar una pausa grupal?",
+      "chunk": "Sí, el administrador o RRHH puede registrar pausas grupales para múltiples empleados simultáneamente.",
+      "metadata": {
+        "modulo": "pausas",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0057",
+      "source": "manual-soporte",
+      "title": "¿Dónde puedo ver mis datos personales?",
+      "chunk": "En tu perfil de usuario, aparecen tu CI, nombres, correo, teléfono y otros datos registrados en el sistema.",
+      "metadata": {
+        "modulo": "perfil",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0058",
+      "source": "manual-soporte",
+      "title": "¿Cómo navego por el sistema?",
+      "chunk": "Usa la barra de menú superior para acceder a Inicio, Personal, Turnos, Reportes, Pausas y tu Perfil.",
+      "metadata": {
+        "modulo": "navegacion",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0059",
+      "source": "manual-soporte",
+      "title": "¿Qué es el módulo de Clientes?",
+      "chunk": "El módulo de Clientes permite gestionar información de clientes y asociarla a eventos o proyectos.",
+      "metadata": {
+        "modulo": "clientes",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0060",
+      "source": "manual-soporte",
+      "title": "¿Qué es el módulo de Datos de Empresa?",
+      "chunk": "El módulo de Datos de Empresa muestra información general de la organización, horarios y políticas.",
+      "metadata": {
+        "modulo": "empresa",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0061",
+      "source": "manual-soporte",
+      "title": "¿Cómo cierro sesión?",
+      "chunk": "Ve a tu perfil o menú de usuario y selecciona Cerrar sesión. Se eliminará tu sesión actual.",
+      "metadata": {
+        "modulo": "autenticacion",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0062",
+      "source": "manual-soporte",
+      "title": "¿El sistema registra automáticamente mis horarios?",
+      "chunk": "No, debes registrar manualmente cada evento (entrada, salida, pausas) presionando los botones correspondientes.",
+      "metadata": {
+        "modulo": "firma",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0063",
+      "source": "manual-soporte",
+      "title": "¿Puedo ver a otros empleados de mi área?",
+      "chunk": "Depende de los permisos. Algunos usuarios solo ven sus propios datos, mientras que administradores ven toda el área.",
+      "metadata": {
+        "modulo": "empleados",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0064",
+      "source": "manual-soporte",
+      "title": "¿Qué sucede si no presiono la firma de salida?",
+      "chunk": "Tu jornada quedará abierta. El administrador puede cerrarla manualmente o completarla al día siguiente.",
+      "metadata": {
+        "modulo": "firma",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0065",
+      "source": "manual-soporte",
+      "title": "¿Qué es un atraso?",
+      "chunk": "Un atraso es un tiempo no registrado entre el final de un evento y el inicio del siguiente (ej: llegada tarde, falta de firma).",
+      "metadata": {
+        "modulo": "conceptos",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0066",
+      "source": "manual-soporte",
+      "title": "¿Dónde puedo ver mis atrasos?",
+      "chunk": "En el reporte de jornada total, aparece una columna de atrasos que muestra tiempos no contabilizados.",
+      "metadata": {
+        "modulo": "reportes",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0067",
+      "source": "manual-soporte",
+      "title": "¿Cómo contacto al soporte técnico?",
+      "chunk": "Busca el botón de Contacto o Soporte en la página. También puedes escribir al correo de soporte o llamar al número especificado.",
+      "metadata": {
+        "modulo": "soporte",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0068",
+      "source": "manual-soporte",
+      "title": "¿El sistema es compatible con celular?",
+      "chunk": "Sí, el sistema es responsive y funciona en celulares, tablets y computadoras de escritorio.",
+      "metadata": {
+        "modulo": "soporte",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0069",
+      "source": "manual-soporte",
+      "title": "¿Qué debo hacer si veo un error en la pantalla?",
+      "chunk": "Anota el código de error, toma una captura, y comunícalo al soporte. Intenta refrescar la página primero.",
+      "metadata": {
+        "modulo": "soporte",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0070",
+      "source": "manual-soporte",
+      "title": "¿Cuál es el horario de atención de soporte?",
+      "chunk": "El soporte está disponible de lunes a viernes de 8:00 AM a 6:00 PM. Fuera de este horario consulta el correo.",
+      "metadata": {
+        "modulo": "soporte",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0071",
+      "source": "manual-soporte",
+      "title": "Como registrar una firma",
+      "chunk": "Para registrar una firma (entrada o salida):\n1) Ve a la seccion FIRMA.\n2) Presiona ENTRADA cuando llegas.\n3) Presiona SALIDA al terminar la jornada.\nEl sistema registra la hora y calcula atrasos si corresponde.",
+      "metadata": {
+        "modulo": "firma",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0072",
+      "source": "manual-soporte",
+      "title": "Como agregar un turno (reservar)",
+      "chunk": "Para agregar o reservar un turno:\n1) Abre la seccion TURNOS.\n2) Busca un turno disponible.\n3) Selecciona el turno y presiona RESERVAR.\nSi no hay turnos disponibles, consulta con tu administrador.",
+      "metadata": {
+        "modulo": "turnos",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    },
+    {
+      "id": "kb_0073",
+      "source": "manual-soporte",
+      "title": "Como sacar un reporte",
+      "chunk": "Para sacar un reporte:\n1) Ve a REPORTES.\n2) Elige Jornada total o Pausas/Visitas/Reuniones.\n3) Selecciona fecha inicio y fin.\n4) Presiona GENERAR.\n5) Puedes descargar en Excel.",
+      "metadata": {
+        "modulo": "reportes",
+        "rol": "usuario"
+      },
+      "createdAt": "2026-02-12T00:00:00.000Z"
+    }
+  ]
+}

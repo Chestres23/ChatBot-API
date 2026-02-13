@@ -1,0 +1,70 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama-server-chatbot
+    ports:
+      - "11434:11434"
+    volumes:
+      - ./ollama_models:/root/.ollama/models
+    environment:
+      - OLLAMA_HOST=0.0.0.0:11434
+      - OLLAMA_LOAD_TIMEOUT=10m
+      - OLLAMA_KEEP_ALIVE=10m
+    healthcheck:
+      test: ["CMD-SHELL", "ollama list >/dev/null 2>&1"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+    networks:
+      - chatbot-net
+
+  ollama-init:
+    image: ollama/ollama:latest
+    container_name: ollama-init
+    depends_on:
+      ollama:
+        condition: service_healthy
+    volumes:
+      - ./ollama_models:/root/.ollama/models
+    environment:
+      - OLLAMA_HOST=ollama:11434
+    entrypoint: ["/bin/sh", "-c"]
+    command: "set -e; until ollama list >/dev/null 2>&1; do echo 'Waiting for Ollama...'; sleep 2; done; if ! ollama show mistral-local >/dev/null 2>&1; then echo 'Creating model mistral-local...'; ollama create mistral-local -f /root/.ollama/models/Modelfile.mistral; fi; echo 'Model ready.'"
+    restart: "no"
+    networks:
+      - chatbot-net
+
+  chatbot-soporte-api:
+    build:
+      context: ./chatbot-soporte-api
+      dockerfile: Dockerfile
+    container_name: chatbot-soporte-api
+    environment:
+      PORT: 3005
+      HOST: 0.0.0.0
+      USE_LLM: "true"
+      LMSTUDIO_BASE_URL: http://ollama:11434
+      LOCAL_LLM_MODEL: mistral-local
+      RAG_TOPK: 6
+      RAG_MIN_SCORE: 0.08
+      SYNC_ON_START: "false"
+      SYNC_INTERVAL_MINUTES: 0
+      SYNC_REPORT_DAYS: 7
+      SYNC_SOURCE_LIMIT: 50
+      SYNC_TIMEOUT_MS: 15000
+      NODE_ENV: production
+    ports:
+      - "3005:3005"
+    depends_on:
+      ollama:
+        condition: service_healthy
+      ollama-init:
+        condition: service_completed_successfully
+    restart: unless-stopped
+    networks:
+      - chatbot-net
+
+networks:
+  chatbot-net:
+    driver: bridge
